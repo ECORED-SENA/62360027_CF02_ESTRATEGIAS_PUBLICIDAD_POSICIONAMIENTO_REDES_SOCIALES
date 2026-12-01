@@ -104,7 +104,7 @@
           p.mb-0 A continuación, se presenta un video  que explica cómo los objetivos de una campaña publicitaria orientan la inversión, la distribución del presupuesto, la duración y la selección de métricas, destacando la importancia de evaluar los resultados de acuerdo con el propósito definido para cada campaña.
       figure(data-aos="zoom-in").mb-0
         .video
-          iframe(width="560" height="315" src="https://www.youtube.com/embed/2L91WMqw96A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+          iframe(width="560" height="315" src="https://www.youtube.com/embed/UjZVysrrPI4?si=1HHY35IWehXF4wCY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
         figcaption Video. Objetivos y evaluación de campañas publicitarias
 
 </template>
